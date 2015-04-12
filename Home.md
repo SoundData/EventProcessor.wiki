@@ -2,6 +2,7 @@
 
 1. Make sure the latest version of [Xcode](https://developer.apple.com/xcode/downloads/) is installed from the App Store.
 2. Get the [0MQ source](http://download.zeromq.org/zeromq-4.0.5.tar.gz).
+14. Extract it: `tar zxvf zeromq-4.0.5.tar.gz` and `cd` into the directory it creates.
 3. Build 0MQ:
 
     ```bash
